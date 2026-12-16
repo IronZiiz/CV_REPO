@@ -35,11 +35,14 @@ export function ProjectGallery({
   open,
   onClose,
   label,
+  note,
 }: {
   items: GalleryItem[]
   open: boolean
   onClose: () => void
   label: string
+  // Shown under every caption, e.g. that the screenshots use fictitious data.
+  note?: string
 }) {
   const { t } = useI18n()
   const [index, setIndex] = useState(0)
@@ -124,7 +127,7 @@ export function ProjectGallery({
           <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
             {current.caption}
           </p>
-          <p className="mt-1 text-xs text-muted-foreground/80">{t('projects.galleryNote')}</p>
+          {note && <p className="mt-1 text-xs text-muted-foreground/80">{note}</p>}
 
           <div className="mt-3 flex items-center justify-between gap-3">
             <GalleryButton onClick={() => go(-1)} label={t('projects.galleryPrev')}>

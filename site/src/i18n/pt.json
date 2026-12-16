@@ -344,6 +344,20 @@
           "src": "api-endpoint",
           "caption": "Um endpoint aberto: parâmetros, respostas e exemplos documentados."
         }
+      ],
+      "rag": [
+        {
+          "src": "rag-arquitetura",
+          "caption": "Arquitetura — ingestão (corpus → trechos → embedding → pgvector) e consulta (FastAPI → busca → reranker → LLM → resposta com fonte ou recusa)."
+        },
+        {
+          "src": "rag-api",
+          "caption": "Chamadas reais à API — à esquerda, uma pergunta do gabarito respondida com a fonte citada; à direita, uma pergunta fora do corpus, recusada."
+        },
+        {
+          "src": "rag-cicd",
+          "caption": "CI/CD com GitHub Actions — cada pull request mede a busca e a compara com a baseline: passa sem mudança e reprova as duas sabotagens."
+        }
       ]
     }
   },

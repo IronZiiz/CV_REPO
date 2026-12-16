@@ -344,6 +344,20 @@
           "src": "api-endpoint",
           "caption": "An expanded endpoint: parameters, responses and documented examples."
         }
+      ],
+      "rag": [
+        {
+          "src": "rag-arquitetura",
+          "caption": "Architecture — ingestion (corpus → chunks → embedding → pgvector) and query (FastAPI → retrieval → reranker → LLM → answer with sources, or a refusal)."
+        },
+        {
+          "src": "rag-api",
+          "caption": "Real API calls — on the left, a reference question answered with its source cited; on the right, a question outside the corpus, declined."
+        },
+        {
+          "src": "rag-cicd",
+          "caption": "CI/CD with GitHub Actions — every pull request measures retrieval and compares it with the baseline: it passes with no change and fails both sabotages."
+        }
       ]
     }
   },

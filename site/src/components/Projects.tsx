@@ -50,7 +50,9 @@ const MEDIA: Record<string, Media | undefined> = {
 // The two RCM projects: the source is closed, and the demo runs on fictitious data.
 // DEMO_URL is pending: until it is filled in, the card shows the note without a button.
 const DEMO_URL = ''
-const CLOSED_SOURCE = ['dashboard', 'api']
+const CLOSED_SOURCE = ['dashboard', 'api', 'rag']
+// Only the RCM screenshots come from a demo with fictitious data; the RAG images are real.
+const FICTITIOUS_DATA = ['dashboard', 'api']
 
 // Dashboard and API links are still pending (DECISIONS.md). The RAG repository is
 // private, so its card has no link.
@@ -220,6 +222,7 @@ function ProjectCard({ project, dimmed }: { project: Project; dimmed: boolean })
         open={galleryOpen}
         onClose={() => setGalleryOpen(false)}
         label={`${project.title} — ${t('projects.gallery')}`}
+        note={FICTITIOUS_DATA.includes(project.id) ? t('projects.galleryNote') : undefined}
       />
     </article>
   )
