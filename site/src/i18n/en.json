@@ -37,7 +37,7 @@
       "title": "Who am I?",
       "paragraphs": [
         "**Data scientist with almost 2 years of experience in commercial analytics and CRM** at RCM Electrical Cables. **I replaced scattered, outdated Excel spreadsheets**, used to calculate KPIs and track the company's metrics, **with a single source of data** fed by a **daily, auditable** pipeline. **I developed 3 dashboards** for the executive team: **a company-wide overview, sales rep performance and a dedicated customer view**. I also **developed a monthly revenue forecast with Prophet (MAPE, mean absolute percentage error, of ~9%, up to three months ahead) and a FastAPI service** that integrates this data into the systems used by the commercial and finance teams. **I hold a bachelor's degree in Physics from UFPR, with [international research in computational neuroscience](https://www.budzinskilab.ca) at the University of Lethbridge (Canada).**",
-        "During my undergraduate studies, I took part in a **project fine-tuning Cellpose-SAM** to identify and measure neurons in histology, in collaboration with the Pharmacology department, and I am first author of the resulting paper. With just 31 annotated images, AP@50 (average precision at a minimum 50% overlap), **the main segmentation metric, rose from 0.129 to 0.747, an increase of nearly 6×**. For neuron counting, **the F1-score reached 0.85.** Segmentation **went from ~15 minutes to under 10 seconds per image**, with quantified error on the morphometric measurements. The work was presented at the International Headache Congress (IHC) 2025 and is under review at Neuroinformatics.",
+        "During my undergraduate studies, I took part in a **project fine-tuning Cellpose-SAM** to identify and measure neurons in histology, in collaboration with the Pharmacology department, and I am first author of the resulting paper. With just 31 annotated images, AP@50 (average precision at a minimum 50% overlap), **the main segmentation metric, rose from 0.129 to 0.747, an increase of nearly 6×**. For neuron counting, **the F1-score reached 0.85.** Segmentation **went from ~15 minutes to under 10 seconds per image**, with quantified error on the morphometric measurements. The work was presented at the International Headache Congress (IHC) 2025 and has been accepted for publication in Neuroinformatics, to be published by 15 December 2026.",
         "While still an undergraduate, I was a **special student in the graduate course on Deep Learning**, took subjects such as **Algorithms and Data Structures I** and **Statistics**, and served as **project manager** at the junior enterprise [Mathmorphosis](https://www.instagram.com/mathmorphosis/), where I **led the team at [UFPR's 1st Data Hackathon](https://ufpr.br/eventos/hackathon-ia/)**, where we took Top 3."
       ]
     },
@@ -146,8 +146,6 @@
   },
   "projects": {
     "title": "Projects",
-    "rowPrev": "Previous projects",
-    "rowNext": "Next projects",
     "demo": "View project",
     "code": "View code",
     "newTab": "(opens in a new tab)",
@@ -191,6 +189,25 @@
         "description": "**Unlocked the analytics layer**: the analyses were trapped inside Streamlit and no other company system could consume them. In **2 weeks** I built an API in a modular architecture organised by business domain, with **203 endpoints**, a single response contract, Pydantic v2 validation and centralised error handling. I wrote a **coupling smoke test covering 704 calls in ~55s**, which **found 2 real bugs** in the analytics layer, both fixed. **The business logic was left untouched**, and everything was documented with Swagger."
       },
       {
+        "id": "rag",
+        "title": "RAG from scratch, end-to-end",
+        "institution": "",
+        "period": "Dec 2026",
+        "chips": [
+          "Python",
+          "Qwen3-Embedding",
+          "Qwen3.5 (Ollama)",
+          "PostgreSQL + pgvector",
+          "FastAPI",
+          "Pydantic",
+          "Docker Compose",
+          "DynamoDB",
+          "GitHub Actions"
+        ],
+        "highlights": [],
+        "description": "An assistant that answers questions about the documentation of my research project in Canada, **citing the source, or declining when the answer is not in the documents**. On a reference set of **150 questions** (30 with no answer), retrieval brings the right passage into the top 3 in **95%** of cases (114 of 120). The assistant **declined all 30 unanswerable questions**, with only **4% wrongful refusals** (5 of 120). The answer contains the key fact in **70%** of cases under the automatic check, which is strict (84 of 120). On the engineering side, **373 automated tests** run on every pull request. Retrieval gives **the same result on 150 of 150 questions** on the Mac, in the container and in CI, and a **quality gate** rejects even a **2.5 p.p.** drop in retrieval."
+      },
+      {
         "id": "hackathon",
         "title": "Institutional Evaluation Platform — UFPR's 1st Data Hackathon",
         "institution": "",
@@ -222,9 +239,9 @@
           "Fine-tuning"
         ],
         "highlights": [
-          "Paper submitted"
+          "Paper accepted"
         ],
-        "description": "**An analysis that took ~15 minutes per image now takes under 10 seconds**, enabling large-scale studies of the mechanism behind chronic headache. I adapted a foundation model (Cellpose-SAM) to detect and measure neurons in histology: with **just 31 annotated images**, I raised AP@50 **from 0.129 to 0.747 (nearly 6×)**, with an **F1 of 0.849** and Recall of 0.881 — meaning it finds the vast majority of neurons with few false detections and outlines each precisely enough to measure area and diameter, **with the error of each measurement quantified**. **First author of the paper, under peer review at Neuroinformatics**, with results presented at the **International Headache Congress (IHC) 2025**."
+        "description": "**An analysis that took ~15 minutes per image now takes under 10 seconds**, enabling large-scale studies of the mechanism behind chronic headache. I adapted a foundation model (Cellpose-SAM) to detect and measure neurons in histology: with **just 31 annotated images**, I raised AP@50 **from 0.129 to 0.747 (nearly 6×)**, with an **F1 of 0.849** and Recall of 0.881 — meaning it finds the vast majority of neurons with few false detections and outlines each precisely enough to measure area and diameter, **with the error of each measurement quantified**. **First author of the paper, accepted for publication in Neuroinformatics** (to be published by 15 December 2026), with results presented at the **International Headache Congress (IHC) 2025**."
       },
       {
         "id": "cvnn",

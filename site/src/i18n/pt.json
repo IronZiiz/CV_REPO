@@ -37,7 +37,7 @@
       "title": "Quem sou eu?",
       "paragraphs": [
         "**Cientista de Dados com quase 2 anos de experiência em commercial analytics (análise de dados comerciais) e CRM** na RCM Cabos Elétricos. **Substituí planilhas de Excel** descentralizadas e desatualizadas, usadas para calcular KPIs e acompanhar as métricas da empresa, **por uma fonte única de dados** alimentada por um pipeline (fluxo automatizado de extração e tratamento de dados) **diário e auditável.** **Desenvolvi 3 dashboards (painéis analíticos)** para a diretoria: **visão geral da empresa, desempenho dos vendedores e visão específica de clientes**. Também **desenvolvi uma previsão de receita mensal com Prophet (MAPE, erro percentual absoluto médio, de ~9%, até três meses à frente) e uma API em FastAPI** que integra esses dados aos sistemas dos times comercial e financeiro. **Bacharel em Física pela UFPR, com [pesquisa internacional em neurociência computacional](https://www.budzinskilab.ca) na University of Lethbridge (Canadá).**",
-        "Durante a graduação, participei de um **projeto de fine-tuning (ajuste fino) do Cellpose-SAM** para identificar e medir neurônios em histologia, em colaboração com a Farmacologia, e sou primeiro autor do artigo resultante. Com apenas 31 imagens anotadas, a AP@50 (average precision com sobreposição mínima de 50%), **principal métrica de segmentação, subiu de 0,129 para 0,747, um aumento de quase 6×**. Na contagem de neurônios, **o F1-score chegou a 0,85.** A segmentação **passou de ~15 minutos para menos de 10 segundos por imagem**, com erro quantificado nas medidas morfométricas. O trabalho foi apresentado no International Headache Congress (IHC) 2025 e está em revisão na Neuroinformatics.",
+        "Durante a graduação, participei de um **projeto de fine-tuning (ajuste fino) do Cellpose-SAM** para identificar e medir neurônios em histologia, em colaboração com a Farmacologia, e sou primeiro autor do artigo resultante. Com apenas 31 imagens anotadas, a AP@50 (average precision com sobreposição mínima de 50%), **principal métrica de segmentação, subiu de 0,129 para 0,747, um aumento de quase 6×**. Na contagem de neurônios, **o F1-score chegou a 0,85.** A segmentação **passou de ~15 minutos para menos de 10 segundos por imagem**, com erro quantificado nas medidas morfométricas. O trabalho foi apresentado no International Headache Congress (IHC) 2025 e foi aceito para publicação na Neuroinformatics, com publicação prevista até 15/12/2026.",
         "Ainda na graduação, fui **aluno especial na pós-graduação em Deep Learning (aprendizado profundo)**, realizei disciplinas como **Algoritmos e Estrutura de Dados I** e **Estatística**, e fui **gerente de projetos** na empresa júnior [Mathmorphosis](https://www.instagram.com/mathmorphosis/), onde **liderei a equipe no [I Hackathon de Dados da UFPR](https://ufpr.br/eventos/hackathon-ia/)**, onde conquistamos o Top 3."
       ]
     },
@@ -146,8 +146,6 @@
   },
   "projects": {
     "title": "Projetos",
-    "rowPrev": "Projetos anteriores",
-    "rowNext": "Próximos projetos",
     "demo": "Ver projeto",
     "code": "Ver código",
     "newTab": "(abre em nova aba)",
@@ -191,6 +189,25 @@
         "description": "**Desbloqueou a camada analítica**: as análises estavam presas dentro do Streamlit e nenhum outro sistema da empresa conseguia consumi-las. Em **2 semanas**, construí uma API em arquitetura modular por domínio de negócio, com **203 endpoints (pontos de acesso)**, contrato de resposta único, validação Pydantic v2 e tratamento de erro centralizado. Criei um **smoke test de acoplamento com 704 chamadas em ~55s**, que **encontrou 2 bugs reais** na camada analítica, ambos corrigidos. **A lógica de negócio ficou intocada** e tudo foi documentado com Swagger."
       },
       {
+        "id": "rag",
+        "title": "RAG do zero, end-to-end",
+        "institution": "",
+        "period": "dez/2026",
+        "chips": [
+          "Python",
+          "Qwen3-Embedding",
+          "Qwen3.5 (Ollama)",
+          "PostgreSQL + pgvector",
+          "FastAPI",
+          "Pydantic",
+          "Docker Compose",
+          "DynamoDB",
+          "GitHub Actions"
+        ],
+        "highlights": [],
+        "description": "Um assistente que responde perguntas sobre a documentação do meu projeto de pesquisa no Canadá **citando a fonte, ou recusando quando a resposta não está nos documentos**. Num gabarito de **150 perguntas** (30 sem resposta), a busca traz o trecho certo entre os 3 primeiros em **95%** dos casos (114 de 120). O assistente **recusou as 30 perguntas sem resposta**, com só **4% de recusas indevidas** (5 de 120). A resposta traz o fato central em **70%** pela checagem automática, que é rígida (84 de 120). Na implementação, **373 testes automáticos** rodam a cada pull request (pedido de mudança no código). A busca dá o **mesmo resultado em 150 de 150 perguntas** no Mac, no container e no CI (integração contínua), e um **portão de qualidade** reprova até uma piora de **2,5 p.p.** na busca."
+      },
+      {
         "id": "hackathon",
         "title": "Plataforma de Avaliação Institucional — I Hackathon de Dados UFPR",
         "institution": "",
@@ -222,9 +239,9 @@
           "Fine-tuning"
         ],
         "highlights": [
-          "Artigo submetido"
+          "Artigo aceito"
         ],
-        "description": "**Uma análise que levava ~15 minutos por imagem passou a levar menos de 10 segundos**, viabilizando estudos em larga escala sobre o mecanismo da dor de cabeça crônica. Adaptei um modelo de fundação (Cellpose-SAM) para detectar e medir neurônios em histologia: com **apenas 31 imagens anotadas**, elevei o AP@50 **de 0,129 para 0,747 (quase 6×)**, com **F1 de 0,849** e Recall de 0,881 — ou seja, encontra a grande maioria dos neurônios com poucas detecções falsas e delimita cada um com precisão suficiente para medir área e diâmetro, **com o erro de cada medida quantificado**. **Primeiro autor do artigo, em revisão por pares na Neuroinformatics**, com resultados apresentados no **International Headache Congress (IHC) 2025**."
+        "description": "**Uma análise que levava ~15 minutos por imagem passou a levar menos de 10 segundos**, viabilizando estudos em larga escala sobre o mecanismo da dor de cabeça crônica. Adaptei um modelo de fundação (Cellpose-SAM) para detectar e medir neurônios em histologia: com **apenas 31 imagens anotadas**, elevei o AP@50 **de 0,129 para 0,747 (quase 6×)**, com **F1 de 0,849** e Recall de 0,881 — ou seja, encontra a grande maioria dos neurônios com poucas detecções falsas e delimita cada um com precisão suficiente para medir área e diâmetro, **com o erro de cada medida quantificado**. **Primeiro autor do artigo, aceito para publicação na Neuroinformatics** (publicação prevista até 15/12/2026), com resultados apresentados no **International Headache Congress (IHC) 2025**."
       },
       {
         "id": "cvnn",
